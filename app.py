@@ -495,7 +495,10 @@ Format the output exactly like this:
 - Then 5 questions labeled Q1, Q2, ..., each with options A), B), C), D) on separate lines.
 - A section titled "Short-Answer Questions"
 - Then 3 questions labeled Q6, Q7, Q8.
-- At the end, add a section titled "Answer Key" with lines like "Q1: B", "Q2: D", etc.
+-  A section titled "Answer Key"
+   - For Q1–Q5, write the correct option letter, e.g. "Q1: B".
+   - For Q6–Q8, write a short model answer sentence, e.g. "Q6: Because …".
+   - Make sure the answer key includes answers for **all** questions Q1–Q8.
 
 Make sure the questions are clear and directly based on the text.
 
